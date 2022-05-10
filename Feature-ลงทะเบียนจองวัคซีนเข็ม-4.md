@@ -21,11 +21,11 @@
 
 # Project  Management  Tool
 > Project  Management  Tool  ที่เลือก  คือ  `ASANA`
-> วางแผนและการแตก task [Asana](https://app.asana.com/0/1201703511318745/board)
+> วางแผนและการแตก task [Asana](https://app.asana.com/0/1202251371703772/list)
 
 
 # Acceptance Test
-
+> [**https://docs.google.com/spreadsheets/d/1wuZRS6Hwkwz3wJ5a0VRE3If2n67T6sEBKpeG3vbmcz0/edit#gid=0**](https://docs.google.com/spreadsheets/d/1wuZRS6Hwkwz3wJ5a0VRE3If2n67T6sEBKpeG3vbmcz0/edit#gid=0)
 
 # Database
 > Database  ที่เลือกใช้ MondoDB เป็น Database ซึ่งมีภาพรวม Database Collection ดังนี้
