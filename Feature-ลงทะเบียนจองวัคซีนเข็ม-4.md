@@ -25,7 +25,7 @@
 
 
 # Acceptance Test
-> [**https://docs.google.com/spreadsheets/d/1wuZRS6Hwkwz3wJ5a0VRE3If2n67T6sEBKpeG3vbmcz0/edit#gid=0**](https://docs.google.com/spreadsheets/d/1wuZRS6Hwkwz3wJ5a0VRE3If2n67T6sEBKpeG3vbmcz0/edit#gid=0)
+
 
 # Database
 > Database  ที่เลือกใช้ MondoDB เป็น Database ซึ่งมีภาพรวม Database Collection ดังนี้
